@@ -1,0 +1,6 @@
+pandas
+sentence-transformers
+numpy
+openpyxl
+scikit-learn
+torch
